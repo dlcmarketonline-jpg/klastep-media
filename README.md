@@ -1,2 +1,3 @@
 # klastep-media
-Clipuri finale KLASTEP pentru publicare (doar MP4)
+
+Clipuri finale KLASTEP (doar MP4), publicate prin Metricool.
